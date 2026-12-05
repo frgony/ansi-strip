@@ -1,0 +1,17 @@
+[package]
+name = "ansi-strip"
+version = "0.1.0"
+edition = "2021"
+authors = ["frgony"]
+description = "Strip ANSI escape sequences from logs and count them by kind"
+license = "MIT"
+
+[lib]
+name = "ansistrip_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ansistrip"
+path = "src/main.rs"
+
+[dependencies]
